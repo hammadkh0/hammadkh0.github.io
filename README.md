@@ -1,11 +1,11 @@
 # Hammad Khalid's portfolio
 
-This site has a home page, a contact page and case studies for Bkörkortsteori, Cargo World Connect and Legalize PK. It uses HTML, CSS and JavaScript with no build step.
+This site has a home page, a contact page and case studies for Bkörkortsteori, Cargo World Connect, Retail OS Almeera and Legalize PK. It uses HTML, CSS and JavaScript with no build step.
 
 ## Site files
 
 - `index.html` and `contact.html`: home and contact.
-- `work/`: the three case studies.
+- `work/`: the four case studies.
 - `css/style.css`: shared styles, grouped by section and page.
 - `js/case-study.js`: chapter tabs and keyboard navigation. Without JavaScript, all chapters remain visible.
 - `js/contact-form.js`: Web3Forms submission and feedback. Without JavaScript, the browser submits the form directly.

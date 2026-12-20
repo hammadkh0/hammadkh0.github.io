@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retail OS - Almeera | Hammad Khalid</title>
+  <meta name="description" content="How Retail OS Almeera kept product catalog and stock in sync across store tills, Al-Meera’s shopping channels, and marketplace orders from Talabat and Snoonu.">
+  <link rel="canonical" href="https://hammadkh0.github.io/work/al-meera-shopper-web.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Retail OS - Almeera | Hammad Khalid">
+  <meta property="og:description" content="How Retail OS Almeera kept product catalog and stock in sync across store tills, Al-Meera’s shopping channels, and marketplace orders from Talabat and Snoonu.">
+  <meta property="og:url" content="https://hammadkh0.github.io/work/al-meera-shopper-web.html">
+  <meta property="og:image" content="https://hammadkh0.github.io/img/portfolio-og.jpg">
+  <meta property="og:image:alt" content="Hammad Khalid, full stack developer in Islamabad">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/case-study.js" defer></script>
+  <script src="../js/cursor.js" defer></script>
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="wrap">
+    <header class="top">
+      <a href="../" class="logo"><i aria-hidden="true"></i>Hammad Khalid</a>
+      <nav class="links" aria-label="Main">
+        <a href="../#work">Work</a>
+        <a href="../contact.html" class="cta">Contact</a>
+      </nav>
+    </header>
+  </div>
+
+  <main class="wrap" id="main-content" tabindex="-1">
+    <header class="case-hero">
+      <a class="back-link" href="../#work">All work</a>
+      <p class="mono case-label">Enterprise retail in Qatar · Cowlar Design Studio</p>
+      <h1>Retail OS, Almeera</h1>
+      <p class="p-tag">An Apple-like ecosystem for retailers</p>
+      <p class="lede">Al-Meera’s tills, website and shopping app worked from a shared product catalog and stock record. The order aggregator brought Talabat and Snoonu sales into that same record, so an order placed elsewhere still changed what shoppers could buy from Al-Meera online.</p>
+      <div class="owned">
+        <span class="label mono">My scope</span>
+        <ul>
+          <li>Web frontend and shared APIs</li>
+          <li>Bilingual catalog search</li>
+          <li>API performance and order totals</li>
+          <li>Technical leadership and releases</li>
+        </ul>
+      </div>
+      <div class="p-foot">
+        <a class="btn solid" href="https://www.almeera.com.qa/" target="_blank" rel="noopener">Visit Al-Meera’s public site <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <div class="case-metrics-wrap" id="case-results">
+      <p class="section-index mono">Project in numbers</p>
+      <dl class="case-metrics" id="results" aria-label="Project in numbers">
+        <div>
+          <dt>Catalog SKUs indexed for search</dt>
+          <dd>400,000+</dd>
+        </div>
+        <div>
+          <dt>Response times on optimized APIs</dt>
+          <dd>&lt;100 ms</dd>
+        </div>
+        <div>
+          <dt>Development team size</dt>
+          <dd>5</dd>
+        </div>
+      </dl>
+    </div>
+
+    <section class="case-stack" id="stack" aria-labelledby="stack-title">
+      <div class="case-stack-head">
+        <p class="section-index mono">Tools and integrations</p>
+        <h2 id="stack-title">Tech stack</h2>
+      </div>
+      <dl class="stack-groups">
+        <div>
+          <dt>Web and APIs</dt>
+          <dd>Vue.js, TypeScript, Node.js</dd>
+        </div>
+        <div>
+          <dt>Data and search</dt>
+          <dd>PostgreSQL, Redis caching, Elasticsearch</dd>
+        </div>
+        <div>
+          <dt>Store systems and live updates</dt>
+          <dd>SAP catalog imports and point-of-sale integration, MQTT</dd>
+        </div>
+        <div>
+          <dt>Payments</dt>
+          <dd>Cybersource, Qatar National Bank (QNB), SkipCash</dd>
+        </div>
+        <div>
+          <dt>Operations and delivery</dt>
+          <dd>Talabat and Snoonu order aggregation, QR-to-POS handoff, delivery microservice, scheduled jobs on Azure Functions</dd>
+        </div>
+        <div>
+          <dt>Production releases</dt>
+          <dd>Docker, GitLab CI/CD, virtual machines and Azure environments</dd>
+        </div>
+      </dl>
+    </section>
+
+    <div class="case-reader" data-case-reader>
+      <nav class="case-tabs" aria-label="Case study chapters">
+        <a id="tab-overview" href="#case-overview"><span class="tab-index mono" aria-hidden="true">01</span><span>Overview</span><small>Role and brief</small></a>
+        <a id="tab-decisions" href="#case-decisions"><span class="tab-index mono" aria-hidden="true">02</span><span>Decisions</span><small>Trade-offs</small></a>
+        <a id="tab-engineering" href="#case-engineering"><span class="tab-index mono" aria-hidden="true">03</span><span>Engineering</span><small>Build and architecture</small></a>
+      </nav>
+      <div class="case-panel" id="case-overview">
+        <section id="at-a-glance" aria-labelledby="at-a-glance-title">
+          <h2 id="at-a-glance-title">At a glance</h2>
+          <dl class="facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Full stack developer and technical lead. Built the web frontend and APIs used by the mobile apps, led major API refactors and fixes to order calculations, and guided architecture, code reviews and production releases for a five-person development team.</dd>
+            </div>
+            <div>
+              <dt>Company</dt>
+              <dd>Cowlar Design Studio</dd>
+            </div>
+            <div>
+              <dt>Retailer</dt>
+              <dd>Al-Meera, a Qatari grocery chain with more than 60 stores</dd>
+            </div>
+          </dl>
+        </section>
+        <section id="brief" aria-labelledby="brief-title">
+          <h2 id="brief-title">The brief</h2>
+          <p>Online grocery only works if it reflects what's happening in the branch that fills the order. The platform had to bring SAP catalog data, till sales and marketplace orders into the same picture as online prices and stock. On Al-Meera’s own storefront, shoppers could find products in Arabic or English, see what the branch could sell, and follow their order after checkout.</p>
+          <p>Branches also needed room to operate differently. Store staff had to be able to change prices, promotions, storefront layouts, service areas and driver assignments from the admin portal, without opening a ticket or waiting for a release.</p>
+        </section>
+        <section id="approach" aria-labelledby="approach-title">
+          <h2 id="approach-title">How I approached it</h2>
+          <p>The important questions came up at the boundaries between apps: what the website shows after a till sale, which total is used when stock changes during checkout, and what the customer sees once a driver takes the order. I worked through requirements directly with the client, weighed architecture options with the CTO and senior engineers, and paired with mobile developers on how their apps would use the shared APIs.</p>
+          <p>I took on the larger API refactors and order-calculation fixes alongside feature work. As technical lead, I reviewed changes across the storefront, backend, admin portal and mobile repos. That cross-repo view mattered: a change to an order or catalog API had to work for the staff fulfilling it as well as the customer placing it.</p>
+        </section>
+      </div>
+      <div class="case-panel" id="case-decisions">
+        <section id="decisions" aria-labelledby="decisions-title">
+          <h2 id="decisions-title">Key decisions</h2>
+          <ul class="case-detail-grid decision-grid">
+            <li>
+              <h3>One catalog source, with branch-level control</h3>
+              <p>SAP catalog imports gave the platform a shared product baseline. Branches could manage their own prices, offers and availability without maintaining separate copies of the master catalog.</p>
+            </li>
+            <li>
+              <h3>Make storefront changes an admin task</h3>
+              <p>Branch staff could choose what their storefront looked like and how it operated through configuration. Changing a homepage section or a delivery boundary didn't require a code deploy.</p>
+            </li>
+            <li>
+              <h3>Keep slow work out of checkout</h3>
+              <p>Long-running operations moved to background jobs. Checkout could focus on order and payment state, including what happens when two shoppers try to buy the last item.</p>
+            </li>
+            <li>
+              <h3>Keep one stock record across sales channels</h3>
+              <p>When someone orders from Al-Meera on Talabat or Snoonu, the groceries come off the same branch shelves that supply Al-Meera’s own website and app. If that sale only exists in the marketplace, Al-Meera can still show those items as available online.</p>
+              <p>We built an aggregator so store staff could scan a QR code to bring the marketplace cart into the till. The till recorded the sale and issued a receipt, and Al-Meera’s website and app reflected what was left in stock.</p>
+            </li>
+          </ul>
+        </section>
+      </div>
+      <div class="case-panel" id="case-engineering">
+        <section id="build" aria-labelledby="build-title">
+          <h2 id="build-title">What we shipped</h2>
+          <p>My work on the storefront, shared APIs and checkout connected the customer experience to the systems store staff, pickers and drivers used to fulfill orders.</p>
+          <ul class="case-detail-grid build-grid">
+            <li>
+              <h3>Catalog and inventory across channels</h3>
+              <p>The platform imported SAP catalog files and distributed product changes across store systems and digital channels. Sales at the till updated online inventory, and MQTT carried live price, catalog and configuration changes to the apps.</p>
+            </li>
+            <li>
+              <h3>Marketplace order aggregator</h3>
+              <p>The QR-to-POS handoff brought Talabat and Snoonu carts into Al-Meera’s point-of-sale system. Marketplace sales could then update the same branch inventory as in-store purchases.</p>
+            </li>
+            <li>
+              <h3>A storefront each branch could configure</h3>
+              <p>The configurator covered themes, colors, fonts, homepage layouts, section order and FAQs. Staff could also edit product attributes, generate marketing QR links, set delivery geofences and assign drivers to stores.</p>
+            </li>
+            <li>
+              <h3>Search that works in Arabic and English</h3>
+              <p>Elasticsearch indexed more than 400,000 SKUs. Locale-aware stemming and synonyms covered different forms and names for a product; semantic vector search helped when shoppers didn't type the exact catalog wording.</p>
+            </li>
+            <li>
+              <h3>Checkout that accounts for retries and stock changes</h3>
+              <p>Checkout handled multiple payment gateways, duplicate submissions and orders racing for the last unit. I fixed calculation discrepancies so the totals shown to customers agreed with the amounts used at checkout.</p>
+            </li>
+            <li>
+              <h3>Delivery status after checkout</h3>
+              <p>Pickers prepared orders in the store. For orders placed through Al-Meera’s storefront, a separate delivery service let shoppers follow the driver in real time. Azure Functions handled scheduled jobs for orders, deliveries and store operations.</p>
+            </li>
+            <li>
+              <h3>Faster APIs and tag-driven releases</h3>
+              <p>API refactors brought the endpoints I optimized below 100 ms. After code merged, a release tag triggered GitLab to build and deploy Docker-based releases to virtual machines and Azure environments.</p>
+            </li>
+          </ul>
+        </section>
+        <section id="architecture" aria-labelledby="architecture-title">
+          <h2 id="architecture-title">Architecture</h2>
+          <figure class="architecture system-map">
+            <p class="diagram-title mono">Retail OS, Almeera / Commerce system map</p>
+            <div class="system-route">
+              <ul class="map-pair" role="list" aria-label="Al-Meera apps and partner order channels">
+                <li class="map-node">
+                  <svg class="map-symbol" viewBox="0 0 96 66" aria-hidden="true">
+                    <rect x="7" y="6" width="57" height="43" rx="4"/>
+                    <path d="M7 16h57M27 49l-4 9h26l-4-9M13 11h1m5 0h1"/>
+                    <rect x="70" y="16" width="18" height="45" rx="4"/>
+                    <path d="M70 23h18M70 53h18M76 57h6"/>
+                  </svg>
+                  <strong>Al-Meera apps</strong>
+                  <span>Admin, storefront, shopper app, picker app and driver app</span>
+                </li>
+                <li class="map-node">
+                  <svg class="map-symbol" viewBox="0 0 96 66" aria-hidden="true">
+                    <rect x="23" y="8" width="15" height="15" rx="2"/>
+                    <rect x="58" y="8" width="15" height="15" rx="2"/>
+                    <rect x="23" y="43" width="15" height="15" rx="2"/>
+                    <path d="M29 15h3m32 0h3M29 50h3m12-22h8v8h8v8h-8v14m12-29h9v12m-9 10h9v7M44 8v12M23 30h14"/>
+                  </svg>
+                  <strong>Marketplace orders</strong>
+                  <span>Talabat and Snoonu carts reach the store’s till by QR scan</span>
+                </li>
+              </ul>
+              <div class="map-link" aria-hidden="true">
+                <svg viewBox="0 0 400 62" preserveAspectRatio="none">
+                  <path d="M100 0V13Q100 20 107 20H200M300 0V13Q300 20 293 20H200M200 20V60"/>
+                </svg>
+                <span class="map-end"></span>
+                <span class="map-link-label mono">Apps and order intake</span>
+              </div>
+              <div class="map-node map-api">
+                <svg class="map-symbol" viewBox="0 0 96 66" aria-hidden="true">
+                  <rect x="12" y="3" width="72" height="16" rx="4"/>
+                  <rect x="12" y="24" width="72" height="16" rx="4"/>
+                  <rect x="12" y="45" width="72" height="16" rx="4"/>
+                  <path d="M21 11h2m5 0h2m34-2v4m5-4v4m5-4v4M21 32h2m5 0h2m34-2v4m5-4v4m5-4v4M21 53h2m5 0h2m34-2v4m5-4v4m5-4v4"/>
+                </svg>
+                <strong>Commerce platform</strong>
+                <span>Shared catalog, branch configuration, checkout, inventory and dispatch</span>
+              </div>
+              <div class="map-link map-fork" aria-hidden="true">
+                <svg viewBox="0 0 400 62" preserveAspectRatio="none">
+                  <path d="M200 0V19H107Q100 19 100 26V60M200 19H293Q300 19 300 26V60"/>
+                </svg>
+                <span class="map-end"></span>
+                <span class="map-end"></span>
+                <span class="map-link-label mono">Data and search</span>
+                <span class="map-link-label mono">Service integrations</span>
+              </div>
+              <ul class="map-pair" role="list" aria-label="Commerce data and service integrations">
+                <li class="map-node">
+                  <svg class="map-symbol map-storage" viewBox="0 0 96 66" aria-hidden="true">
+                    <path d="M21 13v39c0 6 12 11 27 11s27-5 27-11V13"/>
+                    <ellipse cx="48" cy="13" rx="27" ry="11"/>
+                    <path d="M21 26c0 6 12 11 27 11s27-5 27-11M21 39c0 6 12 11 27 11s27-5 27-11"/>
+                  </svg>
+                  <strong>Storage, cache and search</strong>
+                  <span>PostgreSQL, Redis and Elasticsearch</span>
+                </li>
+                <li class="map-node">
+                  <svg class="map-symbol map-cloud" viewBox="0 0 96 66" aria-hidden="true">
+                    <path d="M24 50a15 15 0 0 1-3-29 17 17 0 0 1 31-4 14 14 0 0 1 22 9 12 12 0 1 1-1 24Z"/>
+                    <path d="M36 33h24m-12-8v16"/>
+                    <circle cx="48" cy="33" r="13"/>
+                  </svg>
+                  <strong>Store and fulfillment services</strong>
+                  <span>SAP and point of sale, payment gateways, delivery service and Azure Functions</span>
+                </li>
+              </ul>
+            </div>
+            <figcaption>SAP feeds the shared catalog. A QR scan loads the marketplace cart at the till, which issues the receipt and records the sale against the same stock used by Al-Meera’s website and app. The integration keeps inventory in sync without taking over partner delivery.</figcaption>
+          </figure>
+        </section>
+      </div>
+    </div>
+
+    <nav class="case-neighbors" aria-label="More case studies">
+      <a href="cargo-world-connect.html" rel="prev"><span class="mono">Previous</span>Cargo World Connect</a>
+      <a href="legalize-pk.html" rel="next"><span class="mono">Next</span>Legalize PK</a>
+    </nav>
+  </main>
+  <footer class="contact" id="contact">
+    <div class="wrap">
+      <div class="footer-intro">
+        <div>
+          <p class="kicker mono">Get in touch</p>
+          <h2>Say <em>hello.</em></h2>
+        </div>
+        <div class="footer-message">
+          <p>I'm a full stack developer based in Islamabad. Have a question about my work? I'd be happy to talk.</p>
+          <a class="mail" href="mailto:hammad5718@gmail.com">hammad5718@gmail.com</a>
+        </div>
+      </div>
+      <div class="bottom mono">
+        <span>© 2026 Hammad Khalid · Islamabad</span>
+        <nav class="profile-links footer-profiles" aria-label="Social profiles in the footer">
+          <a href="https://github.com/hammadkh0" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/muhammad-hammad-khalid-096488219/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
