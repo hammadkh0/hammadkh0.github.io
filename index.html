@@ -17,6 +17,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/cursor.js" defer></script>
 </head>
 <body class="home-page">
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -41,6 +42,10 @@
       <section class="hero" id="hero">
         <div>
           <p class="hello mono">Hi, I'm <b>Hammad</b>, a full stack developer in Islamabad.</p>
+          <nav class="profile-links hero-profiles" aria-label="Social profiles in the introduction">
+            <a href="https://github.com/hammadkh0" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/muhammad-hammad-khalid-096488219/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+          </nav>
           <h1>From the first <em>question</em> to the last deploy.</h1>
           <p class="lede">I take responsibility for what my team ships. I help decide what to build, design the screens, and build the web app and API. At Cowlar, I also led code reviews and production releases.</p>
           <div class="hero-actions">
@@ -78,7 +83,6 @@
           <div><p class="section-index mono">01 / Selected work</p>
             <h2>Things I've <em>shipped</em></h2>
           </div>
-          <p>Work at Empeer and Cowlar, plus a Constitution explorer I built independently.</p>
         </div>
 
         <article class="project">
@@ -86,7 +90,7 @@
             <div class="p-meta mono"><span class="live">Live</span><span>EdTech · Sweden</span><span>2026</span></div>
             <h3>Bkörkortsteori</h3>
             <p class="p-tag">Driving theory, in six languages</p>
-            <p class="desc">I rebuilt a Swedish driving theory site with a public handbook, timed mock exams, an AI tutor and Stripe subscriptions. The owner can edit lessons and manage questions in the admin portal.</p>
+            <p class="desc">Get ready for Sweden's driving theory test in the language you learn best. Start with the free handbook, practice under exam conditions, and ask an AI tutor to explain the rules that don't click yet.</p>
             <div class="owned">
               <span class="label mono">What I did</span>
               <ul>
@@ -94,7 +98,7 @@
                 <li>Delivery plan</li>
                 <li>UI design</li>
                 <li>API</li>
-                <li>Web app</li><li class="other">Mobile app by Hashaam Khan</li>
+                <li>Web app</li>
               </ul>
             </div>
             <div class="p-foot">
@@ -132,7 +136,7 @@
                 <li>Build plan</li>
                 <li>UI design</li>
                 <li>API</li>
-                <li>Web app</li><li class="other">Original scope by Arham Aamir</li>
+                <li>Web app</li>
               </ul>
             </div>
             <div class="p-foot">
@@ -159,7 +163,7 @@
             <div class="p-meta mono"><span class="live">Live</span><span>E-commerce · Qatar</span><span>Cowlar</span></div>
             <h3>Shopper Web, Al-Meera</h3>
             <p class="p-tag">One grocery platform, separate store operations</p>
-            <p class="desc">The platform gave each store control over its catalog, stock and promotions. I helped build the backend and admin tools, worked on Arabic and English product search, and led architecture, code reviews and releases for a five-person team.</p>
+            <p class="desc">Shoppers can find groceries in Arabic or English, while every Al-Meera branch controls what goes on its digital shelves. Stores manage their own products, stock and offers without giving up a shared storefront.</p>
             <div class="owned">
               <span class="label mono">What I did</span>
               <ul>
@@ -201,14 +205,14 @@
             <div class="p-meta mono"><span class="live">Live</span><span>Personal · Civic</span><span>2026</span></div>
             <h3>Legalize PK</h3>
             <p class="p-tag">Pakistan's Constitution, amendment by amendment</p>
-            <p class="desc">Browse 311 articles and compare versions across 24 enacted amendments. I built the static explorer from the git history of Umer Tariq Butt's dataset.</p>
+            <p class="desc">Follow the wording of Pakistan's Constitution as it changed over time. Browse 311 articles and compare versions word by word across 24 enacted amendments.</p>
             <div class="owned">
               <span class="label mono">What I did</span>
               <ul>
                 <li>Idea</li>
                 <li>Data pipeline</li>
                 <li>UI design</li>
-                <li>Frontend</li><li class="other">Dataset by Umer Tariq Butt</li>
+                <li>Frontend</li>
               </ul>
             </div>
             <div class="p-foot">
@@ -244,21 +248,21 @@
               <span class="mini-label">Messaging</span>
               <span class="mini-mark" aria-hidden="true">↔</span>
               <h4>Tour Dash</h4>
-              <p>I added WhatsApp reminders and confirmations through Twilio.</p>
+              <p>Tour operators can register phone numbers with Twilio, set up WhatsApp and SMS templates, and choose what goes out for each tour. The integration also covered Meta onboarding and messaging compliance.</p>
               <span class="mini-action mono">Visit site ↗</span>
             </a>
             <a class="mini mini-humanity" href="https://www.lifesavers.org.pk" target="_blank" rel="noopener">
               <span class="mini-label">Donor matching</span>
               <span class="mini-mark" aria-hidden="true">⊙</span>
               <h4>Humanity Hub</h4>
-              <p>I built the backend and used PostGIS to find nearby eligible donors.</p>
+              <p>Patients submit blood requests and donors see where help is needed in separate portals. Admins register blood banks, assign them to requests, and use PostGIS to find nearby eligible donors. Each bank manages its stock in its own portal.</p>
               <span class="mini-action mono">Visit site ↗</span>
             </a>
             <div class="mini mini-doctor">
-              <span class="mini-label">Backend</span>
+              <span class="mini-label">Telemedicine</span>
               <span class="mini-mark" aria-hidden="true">+</span>
               <h4>Digital Doctor Pakistan</h4>
-              <p>I built the telemedicine backend for appointments, video visits and orders.</p>
+              <p>Patients book a virtual visit and the platform automatically schedules a Zoom meeting for that time. Both the doctor and the patient get the join link.</p>
             </div>
           </div>
         </section>
@@ -271,21 +275,20 @@
           <div><p class="section-index mono">02 / Career</p>
             <h2>Experience</h2>
           </div>
-          <p>Three years building web products and the systems behind them.</p>
         </div>
         <ol class="career-list">
           <li><div class="career-date mono">Dec 2025 to present <span>Current</span></div><div><h3>Empeer</h3><p class="career-role">Full Stack Developer (Contract)</p></div><p>Built the Bkörkortsteori web app and API, including exams and billing. On Cargo World Connect, worked with the COO on requirements and built the marketplace and its operations tools.</p>
           </li>
-          <li><div class="career-date mono">Mar 2024 to Dec 2025</div><div><h3>Cowlar Design Studio</h3><p class="career-role">Full Stack Developer</p></div><p>Led architecture, reviews and releases for a five-person team. Built parts of a grocery platform for Al-Meera and mentored junior developers.</p>
+          <li><div class="career-date mono">Mar 2024 to Dec 2025</div><div><h3>Cowlar Design Studio</h3><p class="career-role">Full Stack Developer</p></div><p>Led architecture, code reviews and production releases for the five-person team behind Al-Meera's grocery platform. Developed backend and admin tools for store-level catalogs, inventory and promotions, worked on Arabic and English search, and mentored junior developers.</p>
           </li>
           <li><div class="career-date mono">Aug 2023 to Jan 2024</div><div><h3>Alachisoft</h3><p class="career-role">Software Developer</p></div><p>Improved Java session handling and automated Azure deployments. Session errors fell 20%, and customer incidents fell 15%.</p>
           </li>
           <li><div class="career-date mono">Sep 2019 to Jul 2023</div><div><h3>COMSATS University Islamabad</h3><p class="career-role">BS Computer Science</p></div><p>Islamabad, Pakistan</p>
           </li>
         </ol>
-        <nav class="about-links" aria-label="Profiles">
-          <a href="https://github.com/hammadkh0" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://www.linkedin.com/in/muhammad-hammad-khalid-096488219/" target="_blank" rel="noopener">LinkedIn</a>
+        <nav class="profile-links about-links" aria-label="Social profiles after experience">
+          <a href="https://github.com/hammadkh0" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/muhammad-hammad-khalid-096488219/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
     </section>
@@ -296,16 +299,20 @@
     <div class="wrap">
       <div class="footer-intro">
         <div>
-          <p class="kicker mono">03 / Get in touch</p>
+          <p class="kicker mono">Get in touch</p>
           <h2>Say <em>hello.</em></h2>
         </div>
         <div class="footer-message">
-          <p>I'm based in Islamabad. Outside work, I built Legalize PK to make it easier to read what changed in Pakistan's Constitution.</p>
+          <p>I'm a full stack developer based in Islamabad. Have a question about my work? I'd be happy to talk.</p>
           <a class="mail" href="mailto:hammad5718@gmail.com">hammad5718@gmail.com</a>
         </div>
       </div>
       <div class="bottom mono">
         <span>© 2026 Hammad Khalid · Islamabad</span>
+        <nav class="profile-links footer-profiles" aria-label="Social profiles in the footer">
+          <a href="https://github.com/hammadkh0" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/muhammad-hammad-khalid-096488219/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+        </nav>
       </div>
     </div>
   </footer>

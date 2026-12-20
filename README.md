@@ -9,6 +9,7 @@ This site has a home page, a contact page and case studies for Bkörkortsteori, 
 - `css/style.css`: shared styles, grouped by section and page.
 - `js/case-study.js`: chapter tabs and keyboard navigation. Without JavaScript, all chapters remain visible.
 - `js/contact-form.js`: Web3Forms submission and feedback. Without JavaScript, the browser submits the form directly.
+- `js/cursor.js`: dot-and-ring mouse cursor. Touch, text fields, reduced motion and forced colors keep the native cursor.
 - `img/`: favicon and social preview image.
 - `.nojekyll`: serves the site as plain static files on GitHub Pages.
 
@@ -26,4 +27,6 @@ The current remote is `hammadkh0/portfolio`. If you enable Pages on that reposit
 
 ## Contact
 
-The home page footer links to email, and the Web3Forms form lives in `contact.html`. Intercept form submissions during automated tests so they do not send email.
+The home and case-study footers link to email, GitHub and LinkedIn. Edit the footer in `index.html`, then run `python tools/sync_footer.py` to update the static copies in `work/`. Use `python tools/sync_footer.py --check` to verify they match. The published pages don't need Python or JavaScript to display the footer.
+
+The Web3Forms form lives in `contact.html`. Intercept form submissions during automated tests so they do not send email.
