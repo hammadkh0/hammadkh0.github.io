@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Hammad Khalid</title>
+  <meta name="description" content="Contact Hammad Khalid, a full stack developer in Islamabad.">
+  <link rel="canonical" href="https://hammadkh0.github.io/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact | Hammad Khalid">
+  <meta property="og:description" content="Contact Hammad Khalid, a full stack developer in Islamabad.">
+  <meta property="og:url" content="https://hammadkh0.github.io/contact.html">
+  <meta property="og:image" content="https://hammadkh0.github.io/img/portfolio-og.jpg">
+  <meta property="og:image:alt" content="Hammad Khalid, full stack developer in Islamabad">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400&family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/contact-form.js" defer></script>
+</head>
+<body class="contact-page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="wrap">
+    <header class="top">
+      <a href="./" class="logo"><i aria-hidden="true"></i>Hammad Khalid</a>
+      <nav class="links" aria-label="Main">
+        <a href="./#work">Work</a>
+        <a href="contact.html" class="cta" aria-current="page">Contact</a>
+      </nav>
+    </header>
+  </div>
+  <main class="wrap" id="main-content" tabindex="-1">
+    <div class="contact-desk">
+      <header>
+        <p class="section-index mono">Contact / Islamabad, Pakistan</p>
+        <h1>Say <em>hello.</em></h1>
+        <p class="lede">Use the form to get in touch about a role or ask about my work.</p>
+        <div class="contact-direct">
+          <p class="mono">Prefer email?</p>
+          <a href="mailto:hammad5718@gmail.com">hammad5718@gmail.com</a>
+        </div>
+      </header>
+      <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="post" aria-labelledby="message-title">
+        <h2 id="message-title">Send a message</h2>
+        <input type="hidden" name="access_key" value="852972e2-c6eb-4837-bbd8-681717235d3f">
+        <input type="hidden" name="from_name" value="Portfolio Contact Form">
+        <input type="checkbox" name="botcheck" hidden>
+        <div class="contact-fields">
+          <label>Name <input type="text" name="name" autocomplete="name" required></label>
+          <label>Email <input type="email" name="email" autocomplete="email" required></label>
+        </div>
+        <label>Subject <input type="text" name="subject" required></label>
+        <label>Message <textarea name="message" rows="5" required></textarea></label>
+        <button class="btn solid" type="submit">Send message</button>
+        <p class="form-status" role="status" id="contact-status"></p>
+      </form>
+    </div>
+  </main>
+  <footer class="case-footer">
+    <div class="wrap">
+      <p>Hammad Khalid · Islamabad</p>
+      <a href="./">Back to home</a>
+    </div>
+  </footer>
+</body>
+</html>
