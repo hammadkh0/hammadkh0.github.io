@@ -27,6 +27,6 @@ The current remote is `hammadkh0/portfolio`. If you enable Pages on that reposit
 
 ## Contact
 
-The home and case-study footers link to email, GitHub and LinkedIn. Edit the footer in `index.html`, then run `python tools/sync_footer.py` to update the static copies in `work/`. Use `python tools/sync_footer.py --check` to verify they match. The published pages don't need Python or JavaScript to display the footer.
+The home and case-study footers link to email, GitHub and LinkedIn. When updating these links or the footer copy, edit `index.html` and the four case-study pages in `work/` together. The footers are plain HTML.
 
 The Web3Forms form lives in `contact.html`. Intercept form submissions during automated tests so they do not send email.
