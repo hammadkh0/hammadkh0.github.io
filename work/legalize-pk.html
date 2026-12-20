@@ -38,7 +38,7 @@
       <p class="mono case-label">Personal civic project · 2026</p>
       <h1>Legalize PK</h1>
       <p class="p-tag">Read how Pakistan's Constitution changed</p>
-      <p class="lede">I built a static explorer for 311 articles of Pakistan's Constitution. Readers can compare versions across 24 enacted amendments and see the words that changed.</p>
+      <p class="lede">Look up any of 311 articles of Pakistan's Constitution, read earlier versions and see exactly which words changed across 24 enacted amendments.</p>
       <div class="owned">
         <span class="label mono">What I did</span>
         <ul>
@@ -46,13 +46,12 @@
           <li>Data pipeline</li>
           <li>UI design</li>
           <li>Frontend</li>
-          <li>Deployment</li><li class="other">Dataset by Umer Tariq Butt</li>
+          <li>Deployment</li>
         </ul>
       </div>
       <div class="p-foot">
         <a class="btn solid" href="https://pk-constitution.netlify.app/" target="_blank" rel="noopener">Visit Legalize PK <span aria-hidden="true">↗</span></a>
         <a href="https://github.com/hammadkh0/legalize-pk/tree/feat/web-view/app" target="_blank" rel="noopener">View source</a>
-        <a href="#stack">View the tech stack</a>
       </div>
     </header>
 
@@ -107,15 +106,11 @@
           <dl class="facts">
             <div>
               <dt>Role</dt>
-              <dd>I chose what the explorer should do, designed the screens, wrote the build pipeline and deployed the web app.</dd>
+              <dd>Independent designer and developer of the web explorer. I built the interface and the pipeline that turns the upstream Git history into searchable article pages, then deployed the site.</dd>
             </div>
             <div>
               <dt>Timeline</dt>
               <dd>21 April 2026, built in one day</dd>
-            </div>
-            <div>
-              <dt>Team</dt>
-              <dd>I built the explorer independently. <a href="https://github.com/UmerTariq1/legalize-pk" target="_blank" rel="noopener">Umer Tariq Butt</a> created the dataset and amendment history.</dd>
             </div>
             <div>
               <dt>Status</dt>
@@ -125,11 +120,13 @@
         </section>
         <section id="brief" aria-labelledby="brief-title">
           <h2 id="brief-title">The brief</h2>
-          <p>A single PDF makes it hard to answer a question like, &quot;What did Article 199 say before the 26th Amendment?&quot; Umer Tariq Butt's dataset already stored the changes in git. I wanted people to read them without using a terminal.</p>
+          <p>A PDF can tell you what Article 199 says in that edition. It can't easily show you what the 27th Amendment changed. To answer that, a reader has to find the previous text and compare two long passages by hand.</p>
+          <p>I forked <a href="https://github.com/UmerTariq1/legalize-pk" target="_blank" rel="noopener">Umer Tariq Butt's repository</a>, which stores the Constitution as Markdown articles and records amendments as Git commits. That history is the source for the explorer I built on top of it.</p>
         </section>
         <section id="approach" aria-labelledby="approach-title">
           <h2 id="approach-title">How I approached it</h2>
-          <p>I started with the article page. I put the version picker and signing dates beside the text, then used real amendment data to test how article search and filters should work.</p>
+          <p>I started with the article page. If you already know the number, you should be able to go straight to the text and switch versions without leaving the article. I kept the amendment, signing date and president beside each version, and put the two texts side by side so readers can see exactly which words were added or removed.</p>
+          <p>The Git history gives me the source text for each version, but readers don't need Git to see it. I pull that text out during the build, attach the amendment details, and generate a page for each article. Search and filters run in the browser, so the published site doesn't need a backend.</p>
         </section>
       </div>
       <div class="case-panel" id="case-decisions">
@@ -189,7 +186,7 @@
                     <circle cx="56" cy="30" r="3"/>
                   </svg>
                   <strong>Upstream Git repository</strong>
-                  <span>Constitution articles in Markdown and amendment history by Umer Tariq Butt</span>
+                  <span>Constitution articles in Markdown and amendment history in Git commits</span>
                 </div>
                 <div class="map-link map-direct" aria-hidden="true">
                   <span class="map-end"></span>

@@ -38,7 +38,7 @@
       <p class="mono case-label">Education in Sweden · 2026</p>
       <h1>Bkörkortsteori</h1>
       <p class="p-tag">Driving theory in six languages</p>
-      <p class="lede">I rebuilt a Swedish driving theory site with a public handbook, timed mock exams, an AI tutor and Stripe subscriptions. The owner can manage lessons, questions and plans in an admin portal.</p>
+      <p class="lede">A learner can go from reading their first lesson to sitting a timed mock exam, all in their preferred language. The handbook is free to read, and paid plans add practice tools and an AI tutor that explains tricky questions.</p>
       <div class="owned">
         <span class="label mono">What I did</span>
         <ul>
@@ -46,12 +46,11 @@
           <li>Delivery plan</li>
           <li>UI design</li>
           <li>API</li>
-          <li>Web app</li><li class="other">Mobile app by Hashaam Khan</li>
+          <li>Web app</li>
         </ul>
       </div>
       <div class="p-foot">
         <a class="btn solid" href="https://www.bkorkortsteori.se" target="_blank" rel="noopener">Visit Bkörkortsteori <span aria-hidden="true">↗</span></a>
-        <a href="#stack">View the tech stack</a>
       </div>
     </header>
 
@@ -118,15 +117,11 @@
           <dl class="facts">
             <div>
               <dt>Role</dt>
-              <dd>I wrote the requirements, planned delivery, designed the screens and was the sole engineer on the web app and API.</dd>
+              <dd>Full stack engineer for the rebuild. I defined the requirements, designed the learner and admin interfaces, and built the Next.js web app and the NestJS API shared by web and mobile.</dd>
             </div>
             <div>
               <dt>Timeline</dt>
               <dd>May to June 2026, about eight weeks</dd>
-            </div>
-            <div>
-              <dt>Team</dt>
-              <dd>Agency teammates made small fixes. <a href="https://www.hashaam.dev" target="_blank" rel="noopener">Hashaam Khan</a> built the React Native app on my API using a handover document I wrote.</dd>
             </div>
             <div>
               <dt>Status</dt>
@@ -136,12 +131,14 @@
         </section>
         <section id="brief" aria-labelledby="brief-title">
           <h2 id="brief-title">The brief</h2>
-          <p>The old PHP site was hard to update and served one market. The client wanted one API for web and mobile, and a handbook learners could read in their own language, including right-to-left Urdu.</p>
-          <p>Paid tests needed server-side access rules. The owner also needed to edit lessons and import questions without asking a developer.</p>
+          <p>The original PHP site served Sweden and was hard to update. The rebuild had to give learners a place to read the rules, practice by topic and take a realistic mock exam in one of six languages, including right-to-left Urdu. It also needed to serve web and mobile from one API and make room for countries with different exam rules.</p>
+          <p>The owner needed to run the platform day to day: publish lessons in different languages, import question banks with images, set pass marks and adjust subscription limits without a code change. Those controls had to work alongside a public handbook and paid tests, with the API enforcing what each plan unlocks.</p>
         </section>
         <section id="approach" aria-labelledby="approach-title">
           <h2 id="approach-title">How I approached it</h2>
-          <p>I reviewed driving theory sites in Sweden and Denmark and wrote a requirements document for 13 modules. I split the work into phases and reviewed the designs with the client. Before development, I drafted 16 screen mockups. I shipped the web and API work in separate pull requests by module.</p>
+          <p>I tried driving theory sites in Sweden and Denmark to see what learners could read for free, which languages they could study in, and how practice tests compared with mock exams. I used that research to define 13 modules and draw 16 mockups, covering both sides of the product: a learner working through a lesson or test, and the owner publishing content and reviewing questions.</p>
+          <p>I treated language and country as separate choices. A learner in Sweden can read the handbook in Urdu without changing the Swedish exam rules. I put timing, pass marks and the mix of question difficulties in settings by country and licence category, with the API in charge of the exam clock.</p>
+          <p>On the admin side, I used a single editor for lesson drafts and publishing, with a preview step for bulk question imports. I also compared paid speech providers with the browser's built-in read-aloud feature. The browser could handle it without adding a separate bill for the owner.</p>
         </section>
       </div>
       <div class="case-panel" id="case-decisions">
@@ -211,7 +208,7 @@
                     <path d="M31 13h34M31 51h34M44 8h8M45 56h6M42 25h12m-12 6h12m-12 6h8"/>
                   </svg>
                   <strong>React Native app</strong>
-                  <span>Built by Hashaam Khan</span>
+                  <span>Separate mobile client on the shared API</span>
                 </li>
               </ul>
 
