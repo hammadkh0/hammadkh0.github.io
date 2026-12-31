@@ -1,0 +1,30 @@
+# Hammad Khalid - Full Stack Developer
+
+> Hammad Khalid is a full stack developer based in Islamabad, Pakistan. He takes web products from requirements and interface design through frontend and API implementation, code review, and production releases.
+
+Core stack: TypeScript, Next.js, React, Vue.js, Node.js, NestJS, MongoDB, and PostgreSQL. His portfolio documents work on REST APIs, WebSockets, bilingual search, payments, inventory, and delivery with Docker and CI/CD.
+
+## Profile and résumé
+
+- [Portfolio and current availability](https://hammadkh0.github.io/): Professional profile, featured projects, and additional work in messaging, donor matching, and telemedicine.
+- [Work experience and education](https://hammadkh0.github.io/#experience): Empeer (full stack developer, contract), Cowlar Design Studio (full stack developer and technical lead on Al-Meera), Alachisoft (software developer), and a BS in Computer Science from COMSATS University Islamabad.
+- [Resume download](https://drive.google.com/uc?export=download&id=1gqjY-xUyr5KxkClzHc2WbccTrLlLOLmu): The same public resume linked from the portfolio homepage.
+
+## Project evidence
+
+- [Bkorkortsteori](https://hammadkh0.github.io/work/bkorkortsteori.html): Designed the learner and admin interfaces and built the Next.js web app and NestJS REST API for a driving theory platform in six interface languages. The case study covers server-timed exams, MongoDB and Prisma, duplicate-safe Stripe billing, and an AI tutor with streamed replies.
+- [Cargo World Connect](https://hammadkh0.github.io/work/cargo-world-connect.html): Led delivery of a freight marketplace and built its Next.js app and NestJS API. The case study covers guest freight queries, quote comparison, authorization and membership rules, and private real-time chat with Socket.IO and a polling fallback.
+- [Retail OS, Almeera](https://hammadkh0.github.io/work/al-meera-shopper-web.html): Led architecture, reviews, and releases for a five-person development team. Worked on shared storefront APIs, Arabic and English Elasticsearch search across 400,000+ catalog SKUs, shared branch inventory, and checkout. The case study reports response times under 100 ms for the APIs he optimized.
+- [Legalize PK](https://hammadkh0.github.io/work/legalize-pk.html): Designed and built a public explorer for 311 articles of Pakistan's Constitution. A Node.js pipeline reads Git history at build time; an Astro and Vue frontend supports version browsing and word-level comparisons.
+
+## Employers
+
+- [Empeer Devlab](https://www.empeer.tech/): Full stack developer (contract); built the Bkörkortsteori web app and API and worked on the Cargo World Connect marketplace.
+- [Cowlar Design Studio](https://cowlardesignstudio.com/): Full stack developer and technical lead on the Al-Meera retail platform.
+- [Alachisoft - NCache product page](https://www.alachisoft.com/ncache/): Software developer at Alachisoft; improved Java session handling and automated Azure deployments.
+
+## Contact and profiles
+
+- [Contact Hammad Khalid](https://hammadkh0.github.io/contact.html): Contact form and public email address.
+- [GitHub](https://github.com/hammadkh0): Public repositories.
+- [LinkedIn](https://www.linkedin.com/in/muhammad-hammad-khalid-096488219/): Professional profile.

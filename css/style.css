@@ -15,7 +15,6 @@
   --serif: "Fraunces", Georgia, serif;
   --body: "DM Sans", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
-  --pad: clamp(20px, 4.5vw, 72px);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 /* Base and shared layout */
@@ -55,9 +54,8 @@ em {
   letter-spacing: 0.04em;
 }
 .wrap {
-  max-width: 1320px;
-  margin: 0 auto;
-  padding: 0 var(--pad);
+  width: 100%;
+  padding-inline: clamp(16px, 3vw, 48px);
 }
 
 /* Site header and navigation */
@@ -382,6 +380,13 @@ h1 em {
   color: var(--mini-mark);
   opacity: 0.22;
   pointer-events: none;
+}
+.mini-humanity .mini-mark {
+  top: 0;
+}
+.mini-doctor .mini-mark {
+  top: -24px;
+  right: 12px;
 }
 .mini-label {
   font: 0.73rem var(--mono);
@@ -1011,6 +1016,11 @@ html {
 .case-reader {
   margin-top: clamp(32px, 5vw, 60px);
 }
+.case-chapters-title {
+  margin-bottom: 12px;
+  color: var(--accent-deep);
+  font: 700 clamp(1.25rem, 2.2vw, 1.65rem)/1.2 var(--display);
+}
 .case-tabs {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1025,14 +1035,21 @@ html {
   align-content: start;
   column-gap: 8px;
   padding: clamp(8px, 2vw, 18px);
+  border: 1px solid var(--line);
   border-radius: 12px;
+  background: var(--card);
   color: var(--accent-deep);
-  font: 700 clamp(0.95rem, 2vw, 1.4rem)/1.25 var(--display);
+  font: 700 clamp(1rem, 2vw, 1.4rem)/1.25 var(--display);
 }
 .case-tabs a:hover {
-  background: var(--card);
+  border-color: var(--accent);
+  background: var(--bg);
+}
+.case-tabs a:focus-visible {
+  outline-offset: 2px;
 }
 .case-tabs a[aria-selected="true"] {
+  border-color: var(--accent-deep);
   background: var(--accent-deep);
   color: var(--on-accent);
 }
@@ -1368,7 +1385,7 @@ html {
 @media (max-width: 640px) {
   .case-tabs a {
     grid-template-columns: 1fr;
-    font-size: clamp(0.85rem, 3vw, 1rem);
+    padding-inline: 6px;
   }
   .case-tabs small {
     display: none;
@@ -1396,15 +1413,26 @@ html {
     right: auto;
   }
 }
+@media (max-width: 400px) {
+  .case-tabs {
+    grid-template-columns: 1fr;
+  }
+  .case-tabs a {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-content: center;
+    min-height: 44px;
+    padding-inline: 12px;
+  }
+  .tab-index {
+    margin-bottom: 0;
+  }
+}
 
 /* Contact page */
 .contact-page {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-}
-.contact-page > .wrap {
-  width: 100%;
 }
 .contact-page main {
   flex: 1;

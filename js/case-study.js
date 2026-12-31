@@ -6,7 +6,15 @@ if (reader) {
   const panels = tabs.map((tab) => document.getElementById(tab.hash.slice(1)));
 
   if (tabs.length && panels.every(Boolean)) {
+    const stackedTabs = window.matchMedia('(max-width: 400px)');
+    const updateOrientation = () => {
+      tabList.setAttribute('aria-orientation', stackedTabs.matches ? 'vertical' : 'horizontal');
+    };
+
     tabList.setAttribute('role', 'tablist');
+    updateOrientation();
+    stackedTabs.addEventListener('change', updateOrientation);
+
     tabs.forEach((tab, index) => {
       tab.setAttribute('role', 'tab');
       tab.setAttribute('aria-controls', panels[index].id);
@@ -53,9 +61,10 @@ if (reader) {
       const current = tabs.indexOf(event.target);
       if (current < 0) return;
       const last = tabs.length - 1;
+      const vertical = stackedTabs.matches;
       const next = {
-        ArrowLeft: current === 0 ? last : current - 1,
-        ArrowRight: current === last ? 0 : current + 1,
+        [vertical ? 'ArrowUp' : 'ArrowLeft']: current === 0 ? last : current - 1,
+        [vertical ? 'ArrowDown' : 'ArrowRight']: current === last ? 0 : current + 1,
         Home: 0,
         End: last,
       }[event.key];

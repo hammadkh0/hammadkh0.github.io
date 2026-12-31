@@ -12,6 +12,7 @@ This site has a home page, a contact page and case studies for Bkörkortsteori, 
 - `js/cursor.js`: dot-and-ring mouse cursor. Touch, text fields, reduced motion and forced colors keep the native cursor.
 - `img/`: favicon and the 1200×630 social preview image.
 - `robots.txt` and `sitemap.xml`: crawl instructions and the published page URLs.
+- `llms.txt`: a plain-text guide linking the résumé, skills, and case studies. Keep it in sync with the public pages when those change.
 - `.nojekyll`: serves the site as plain static files on GitHub Pages.
 
 `assets/` and `design-samples/` are local-only. Keep research, résumé source files, design references, and temporary Python tools there. No Python or other tooling is required for deployment.
